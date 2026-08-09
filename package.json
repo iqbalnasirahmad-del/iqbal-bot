@@ -1,15 +1,18 @@
-{
-  "name": "iqbal-bot",
+{{
+  "name": "iqbal-ai-whatsapp",
   "version": "1.0.0",
-  "main": "server.js",
+  "description": "Iqbal AI WhatsApp Bot with Firebase Config Integration",
+  "main": "index.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node index.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.18",
     "@google/genai": "^0.1.1",
-    "express": "^4.18.2",
+    "@whiskeysockets/baileys": "^6.7.9",
+    "pino": "^9.0.0",
     "qrcode-terminal": "^0.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
-
